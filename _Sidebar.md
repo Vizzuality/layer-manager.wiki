@@ -1,4 +1,0 @@
-* Layer
-  * Vector
-  * Raster
-  * Geojson
