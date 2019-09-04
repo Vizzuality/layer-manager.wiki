@@ -127,6 +127,7 @@
     ]
   },
   "body": {
+    "type": "geojson",
     "vectorLayers": [
       {
         "type": "fill",
