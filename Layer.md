@@ -41,3 +41,15 @@ Check the different types of `layerConfig` depending on the layer type
 
 ### zIndex
 `zIndex` is not required.
+
+### params
+`params` is not required.
+
+### sqlParams
+`sqlParams` is not required.
+
+### decodeParams
+`decodeParams` is not required.
+
+### decodeFunction
+`decodeFunction` is not required.
