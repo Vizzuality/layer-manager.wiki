@@ -29,3 +29,15 @@ Check the different types of `layerConfig` depending on the layer type
 * [Geojson](https://github.com/Vizzuality/layer-manager/wiki/Layer:-geojson)
 * [Raster](https://github.com/Vizzuality/layer-manager/wiki/Layer:-raster)
 * [Vector](https://github.com/Vizzuality/layer-manager/wiki/Layer:-vector)
+
+### provider
+`provider` is required.
+
+### opacity
+`opacity` is not required. By default is set to 1
+
+### visibility
+`visibility` is not required. By default is set to `true`
+
+### zIndex
+`zIndex` is not required.
