@@ -66,16 +66,6 @@
     ]
   },
   "params_config": [],
-  "sql_config": [
-    {
-      "key": "where",
-      "key_params": [
-        {
-          "key": "country",
-          "required": false
-        }
-      ]
-    }
-  ]
+  "sql_config": []
 }
 ```
