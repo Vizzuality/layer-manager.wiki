@@ -85,3 +85,64 @@
   "sql_config": []
 }
 ```
+
+
+## DATA
+```
+{
+  "data": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                45.3515625,
+                57.136239319177434
+              ],
+              [
+                35.859375,
+                47.040182144806664
+              ],
+              [
+                67.1484375,
+                44.59046718130883
+              ],
+              [
+                66.796875,
+                55.3791104480105
+              ],
+              [
+                45.3515625,
+                57.136239319177434
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "body": {
+    "vectorLayers": [
+      {
+        "type": "fill",
+        "paint": {
+          "fill-color": "transparent",
+          "fill-opacity": 0.25
+        }
+      },
+      {
+        "type": "line",
+        "paint": {
+          "line-color": "#FFCC00",
+          "line-width": 2
+        }
+      }
+    ]
+  }
+}
+```
