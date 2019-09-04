@@ -37,7 +37,7 @@
 ```
 
 
-## CARTO
+## CARTO
 ```
 {
   "account": "wri-01",
