@@ -26,6 +26,6 @@ static propTypes = {
 ### layerConfig
 `layerConfig` is required. It will be used by the layer manager to know how to fetch or handle the current layer.
 Check the different types of `layerConfig` depending on the layer type
-[Geojson](https://github.com/Vizzuality/layer-manager/wiki/Layer:-geojson)
-[Raster](https://github.com/Vizzuality/layer-manager/wiki/Layer:-raster)
-[Vector](https://github.com/Vizzuality/layer-manager/wiki/Layer:-vector)
+* [Geojson](https://github.com/Vizzuality/layer-manager/wiki/Layer:-geojson)
+* [Raster](https://github.com/Vizzuality/layer-manager/wiki/Layer:-raster)
+* [Vector](https://github.com/Vizzuality/layer-manager/wiki/Layer:-vector)
