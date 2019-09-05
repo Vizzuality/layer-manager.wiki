@@ -48,6 +48,34 @@ Sometimes you need to parametrize a layer, so it will depend on some values from
 ### params
 `params` is not required.
 
+Given this `layerConfig`:
+```json
+{
+  "type": "raster",
+  "body": {
+    "url": "https://some-tiles-layer/{{year}}/77f8671c-5d56-4285-b841-570efbf341ea/tile/gee/{z}/{x}/{y}"
+  },
+  "maxzoom": 18,
+  "minzoom": 3,
+  "params_config": [
+    {
+      "key": "year",
+      "required": true,
+      "default": 2001,
+      "items": [2001,2002,2003,2004,2005]
+    }
+  ],
+  "sql_config": []
+}
+```
+You should create an object with the keys inside of the `params_config`. This key has a default value, but you can also fill it with some custom values from your app. The result will be:
+```js
+{
+  "year": 2001 // 2001 is the default value, but you can also have your year stored in your app
+}
+```
+
+
 ### sqlParams
 `sqlParams` is not required.
 
