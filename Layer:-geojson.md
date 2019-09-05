@@ -1,6 +1,6 @@
 ## URL
 
-```
+```json
 {
   "type": "geojson",
   "body": {
@@ -88,7 +88,7 @@
 
 
 ## DATA
-```
+```json
 {
   "data": {
     "type": "FeatureCollection",
