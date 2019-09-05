@@ -18,3 +18,53 @@ static propTypes = {
 
 ### children
 `children` is not required. This children should be [Layer components](https://github.com/Vizzuality/layer-manager/wiki/Layer)
+
+## USAGE
+```jsx
+// layer-manager.js
+import React, { PureComponent } from 'react';
+import PropTypes from 'prop-types';
+
+import { LayerManager, Layer } from 'layer-manager/dist/components';
+import { PluginMapboxGl } from 'layer-manager';
+
+class LayerManagerComponent extends PureComponent {
+  static propTypes = {
+    map: PropTypes.object,
+    layers: PropTypes.array,
+    bounds: PropTypes.shape({})
+  };
+
+  render() {
+    const { map, layers, bounds } = this.props;
+
+    return (
+      <LayerManager
+        map={map}
+        plugin={PluginMapboxGl}
+      >
+        {!!layers && layers.map((l, i) => {
+          return (
+            <Layer
+              key={l.id}
+              {...l}
+            />
+          )
+        })}
+      </LayerManager>
+    );
+  }
+}
+
+export default LayerManagerComponent;
+```
+
+```jsx
+// map.js
+<Map>
+  {(map) => {
+    {/* LAYER MANAGER */}
+    <LayerManager map={map} />
+  }}
+</Map>
+```
