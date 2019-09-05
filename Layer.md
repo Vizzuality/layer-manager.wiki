@@ -43,7 +43,9 @@ Check the different types of `layerConfig` depending on the layer type
 `zIndex` is not required. By default, it will be `1000 - i`. This means that the order will be done by the current position of the layer. If you want to put something above you only need to set your custom zIndex. Take into account that the higher custom layer will be 1000 by default, so if you want to something above you will need to set a `zIndex` higher than 1000.
 
 ## Parametrization
-Sometimes you need to parametrize a layer, so it will depend on some values from your application. There are different types. Each of them will cover one different case. Changing `params` or `sqlParams` will remove and add the layer again.
+Sometimes you need to parametrize a layer, so it will depend on some values from your application. There are different types. Each of them will cover one different case. If you want to have parameters to be substituted inside your layerConfig remember to put them between brackets. Example: "https://some-tiles-layer/{{year}}/77f8671c-5d56-4285-b841-570efbf341ea/tile/gee/{z}/{x}/{y}"
+
+Changing `params` or `sqlParams` will remove and add the layer again.
 
 ### params
 `params` is not required.
