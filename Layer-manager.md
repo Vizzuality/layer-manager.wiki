@@ -36,7 +36,7 @@ class LayerManagerComponent extends PureComponent {
   };
 
   render() {
-    const { map, layers, bounds } = this.props;
+    const { map, layers } = this.props;
 
     return (
       <LayerManager
