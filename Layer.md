@@ -42,6 +42,9 @@ Check the different types of `layerConfig` depending on the layer type
 ### zIndex
 `zIndex` is not required. By default, it will be `1000 - i`. This means that the order will be done by the current position of the layer. If you want to put something above you only need to set your custom zIndex. Take into account that the higher custom layer will be 1000 by default, so if you want to something above you will need to set a `zIndex` higher than 1000.
 
+## Params and decoding
+Sometimes you need to parametrize a layer, so it will depend on some values from your application. There are different types. Each of them will cover one different case. 
+
 ### params
 `params` is not required.
 
