@@ -34,7 +34,7 @@ Check the different types of `layerConfig` depending on the layer type
 `provider` is required.
 
 ### opacity
-`opacity` is not required. By default is set to 1
+`opacity` is not required. By default is set to 1. It could de a number between 0 and 1
 
 ### visibility
 `visibility` is not required. By default is set to `true`
