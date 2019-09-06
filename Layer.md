@@ -20,6 +20,9 @@ static propTypes = {
 };
 ```
 
+### layerManager
+`layerManager` is required. It’s passed automatically from the layer manager to the layer children components. So you DON'T need to do anything.
+
 ### id
 `id` is required. It will be used to know which layer should be added, removed or updated. It MUST be unique for each layer
 
