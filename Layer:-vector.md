@@ -1,5 +1,5 @@
-## URL
-```
+## MAPBOX
+```json
 {
   "type": "vector",
   "body": {
@@ -31,8 +31,7 @@
       }
     ]
   },
-  "params_config": [],
-  "service": "mapbox"
+  "params_config": []
 }
 ```
 
