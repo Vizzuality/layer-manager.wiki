@@ -1,4 +1,16 @@
-## MAPBOX
+Vector tiles can come from two sources => **CartoDB** and **Mapbox**. They both use the same [Mapbox spec](https://docs.mapbox.com/mapbox-gl-js/style-spec/?utm_medium=sem&utm_source=google&utm_campaign=sem|google|brand|chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&utm_term=brand&utm_content=chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&gclid=CjwKCAiA58fvBRAzEiwAQW-hzVzTrBLk-1yL0afZ3NwljNFGOY2X9pQT0uwQddFVpJyewCaXZ1FZvxoC4KAQAvD_BwE#layers) for styling. This spec has a powerful thing called [expressions](https://docs.mapbox.com/mapbox-gl-js/style-spec/?utm_medium=sem&utm_source=google&utm_campaign=sem|google|brand|chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&utm_term=brand&utm_content=chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&gclid=CjwKCAiA58fvBRAzEiwAQW-hzVzTrBLk-1yL0afZ3NwljNFGOY2X9pQT0uwQddFVpJyewCaXZ1FZvxoC4KAQAvD_BwE#expressions) for some properties. Thanks to that you can some data driven properties depending on several things (i.e: different sizes of a circle depending on the zoom, different colors depending on the category, different set of geometries depending on zoom)
+
+Everything that is inside `body` are attributes that depends on the provider but the `vectorLayers` one. This one is used for styling by using [Mapbox spec](https://docs.mapbox.com/mapbox-gl-js/style-spec/?utm_medium=sem&utm_source=google&utm_campaign=sem|google|brand|chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&utm_term=brand&utm_content=chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&gclid=CjwKCAiA58fvBRAzEiwAQW-hzVzTrBLk-1yL0afZ3NwljNFGOY2X9pQT0uwQddFVpJyewCaXZ1FZvxoC4KAQAvD_BwE#layers)
+
+Sources:
+- [Carto Maps API](https://carto.com/developers/maps-api/)
+- [Mapbox Vector Tiles](https://docs.mapbox.com/vector-tiles/reference/?utm_medium=sem&utm_source=google&utm_campaign=sem|google|brand|chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&utm_term=brand&utm_content=chko-googlesearch-pr01-dynamicsearchcampaign-nb.broad-all-landingpage-search&gclid=CjwKCAiA58fvBRAzEiwAQW-hzRwxpaZKHu6YlHYh36aVRRlB4_cQTg5sh_RCeXzMWLl0nvtKaO05NxoCgNQQAvD_BwE)
+
+
+## MAPBOX LAYER CONFIG
+- **url**: use this formula => `mapbox://{tilesetId}`. You can copy the tilesetId from Mapbox studio.
+- **source-layer**: You should know which layer of the tileset you want to style and copy the slug associated with it.
+
 ```json
 {
   "type": "vector",
@@ -36,7 +48,9 @@
 ```
 
 
-## CARTO
+## CARTO LAYER CONFIG
+Check 
+- **url**: use this formula => `mapbox://{tilesetId}`. You can copy the tilesetId from Mapbox studio.
 ```
 {
   "account": "wri-01",
