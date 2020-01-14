@@ -50,7 +50,7 @@ Sources:
 
 ## CARTO LAYER CONFIG
 Check 
-- **url**: use this formula => `mapbox://{tilesetId}`. You can copy the tilesetId from Mapbox studio.
+- **layers**: check [Carto Anonymous MAPS API](https://carto.com/developers/maps-api/guides/anonymous-maps/)
 ```
 {
   "account": "wri-01",
