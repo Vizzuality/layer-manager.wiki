@@ -28,10 +28,10 @@ static propTypes = {
 `id` is required. It will be used to know which layer should be added, removed or updated. It MUST be unique for each layer
 
 ### layerType
-They could be `raster`, `vector` and `geojson`. It’s very important to know that depending on the type the `layerConfig` generated MUST be different. You should also take into account the `provider`. There is one special case that is carto. This behaviour will change in future updates, but for the moment at version 2.0.2 it works like this.
+`layerType` is required. They could be `raster`, `vector` and `geojson`. It’s very important to know that depending on the type the `layerConfig` generated MUST be different. You should also take into account the `provider`. There is one special case that is carto. This behaviour will change in future updates, but for the moment at version 2.0.2 it works like this.
 
 ### provider
-`provider` is required.
+`provider` is required. It helps Layer Manager to define how it should fetch the layer. Possible options are => `cartodb`, `gee`, `mapbox`
 
 ### layerConfig
 `layerConfig` is required. It will be used by the layer manager to know how to fetch or handle the current layer.
