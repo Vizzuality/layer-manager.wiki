@@ -51,6 +51,8 @@ Sources:
 ## CARTO LAYER CONFIG
 Check 
 - **layers**: check [Carto Anonymous MAPS API](https://carto.com/developers/maps-api/guides/anonymous-maps/)
+- **source-layer**: It will always be "layer0"
+
 ```
 {
   "account": "wri-01",
